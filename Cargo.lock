@@ -112,8 +112,7 @@ dependencies = [
 [[package]]
 name = "generic-array"
 version = "0.14.7"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a"
+source = "git+https://github.com/RyanGlScott/generic-array.git?branch=backport-hybrid-arrays-to-generic-array-0.14.7#2c9499d9b5ef2fcff3cb54a340c0c5a37a6d87e9"
 dependencies = [
  "typenum",
  "version_check",
